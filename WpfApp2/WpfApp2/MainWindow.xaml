@@ -1,0 +1,23 @@
+﻿<Window x:Class="WpfApp2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox x:Name="tytul" HorizontalAlignment="Left" Height="40" Margin="560,64,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="160" TextChanged="TextBox_TextChanged"/>
+        <Button x:Name="przycisk" Content="DODAJ" HorizontalAlignment="Left" Height="40" Margin="560,314,0,0" VerticalAlignment="Top" Width="160" Background="#FF59CA1B" BorderThickness="2,2,2,2" BorderBrush="#FF0D4002" Click="Button_Click"/>
+        <ListView x:Name="lista" HorizontalAlignment="Left" Height="220" Margin="140,64,0,0" VerticalAlignment="Top" Width="180" d:ItemsSource="{d:SampleData ItemCount=5}" SelectionChanged="ListView_SelectionChanged">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <Label Content="Tytuł:" HorizontalAlignment="Left" Height="30" Margin="475,74,0,0" VerticalAlignment="Top" Width="70"/>
+        <Label Content="Termin:" HorizontalAlignment="Left" Height="30" Margin="475,149,0,0" VerticalAlignment="Top" Width="70"/>
+        <Calendar x:Name="kalendarz" Margin="528,142,48,125"/>
+    </Grid>
+</Window>
